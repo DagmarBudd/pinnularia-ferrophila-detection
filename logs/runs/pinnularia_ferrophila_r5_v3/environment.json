@@ -1,0 +1,30 @@
+{
+  "run": "pinnularia_ferrophila_r5_v3",
+  "date": "2026-11-08 22:14",
+  "start_weights": "yolov8n.pt",
+  "start_from": "coco",
+  "ultralytics": "8.4.61",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "opencv": "4.14.0",
+  "python": "3.13.16",
+  "gpu": "Tesla T4",
+  "params": {
+    "model": "yolov8n.pt",
+    "imgsz": 1024,
+    "epochs": 300,
+    "patience": 50,
+    "batch": 8,
+    "seed": 2
+  },
+  "clahe": {
+    "clip": 2.0,
+    "grid": 8
+  },
+  "classes": {
+    "0": "pinnularia_ferrophila",
+    "1": "pinnularia_ferrophila_girdle",
+    "2": "diatoms_other"
+  },
+  "eval_on": "r5_val79"
+}
