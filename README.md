@@ -48,7 +48,7 @@ Active learning: in each round the model scores a random batch of 15 unannotated
 2. Open the notebooks in Google Colab (GPU for 02–04) and run them in the order 00 → 05; repeat 01 → 02 → 03 for every active-learning round.
 3. Versions: `environment/requirements.txt` (Python 3.13.16, torch 2.14.1, OpenCV 4.14.0, ultralytics 8.4.61, GPU T4). Seeds: split 42, active learning 42, final model 2, random selection 2026 (details in `docs/reproducibility.md`).
 
-The manual steps (annotation, verification, expert selection) cannot be replayed automatically; their results (`split_assignment.csv`, `verification.csv`, `selection.csv`) are in the Zenodo data.
+The manual steps (annotation, verification, expert selection) cannot be replayed automatically; their results (`split_assignment.csv`, `verification.csv`, `selection.csv`) are in `logs/`, the images in the Zenodo data.
 
 ## Documentation and logs
 
@@ -58,7 +58,7 @@ The manual steps (annotation, verification, expert selection) cannot be replayed
 | `docs/reproducibility.md` | versions, seeds, training settings, known gaps |
 | `docs/deviations_from_plan.md` | where the final workflow differs from the original project plan |
 | `makesense/` | class list for makesense.ai and annotation notes |
-| `logs/` | `metrics_log.csv`, `split_assignment.csv`, settings and metrics of every training (`runs/*/args.yaml`, `environment.json`, `results.csv`) |
+| `logs/` | dataset split, settings and metrics of every training, active-learning selections, crop measurements, verification and expert/random selection (see `logs/README.md`) |
 | `environment/requirements.txt` | Python packages |
 
 Documentation of the whole thesis workflow: [pinnularia-ferrophila-analyses/docs](https://github.com/DagmarBudd/pinnularia-ferrophila-analyses/tree/main/docs).
