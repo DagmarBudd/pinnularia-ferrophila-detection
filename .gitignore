@@ -1,0 +1,38 @@
+# --- restricted data: ČGS chemistry (never commit, see docs/data_availability.md)
+*chemismus*.xlsx
+*_INTERNAL*
+*INTERNAL*.xlsx
+
+# --- data and outputs (archived separately)
+*.jpg
+*.jpeg
+*.JPG
+*.png
+*.tif
+*.tiff
+*.tps
+*.nts
+*.pt
+*.zip
+*.xlsx
+runs/
+crops/
+pool/
+raw_images/
+yolo_labels/
+dataset/
+output/
+input/
+models/
+# keep figures that belong to the documentation
+!docs/img/*.png
+
+# --- Python / R / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db

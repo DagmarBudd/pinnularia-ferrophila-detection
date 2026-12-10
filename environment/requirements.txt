@@ -1,0 +1,12 @@
+# Parts 1 and 2 (Google Colab, Python 3.13). Versions of the final runs.
+# Only ultralytics was pinned in the notebooks; the other versions are those recorded in
+# runs/<RUN>/environment.json (part 1) and output/<SET>/run_meta.json (part 2).
+ultralytics==8.4.61
+torch==2.14.1            # Colab image, CUDA build of the T4 runtime
+opencv-python-headless   # 4.14.0 in the final run
+numpy
+scipy
+pandas
+matplotlib
+tqdm
+pillow
