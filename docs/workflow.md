@@ -14,7 +14,7 @@ All photographs are rotated to portrait once (labels are rotated with them) and 
 
 Three classes were annotated with bounding boxes in makesense.ai (`makesense/`): 0 = *P. ferrophila* valve view (target), 1 = *P. ferrophila* girdle view, 2 = other diatoms. The target class was given **only to good valves suitable for cropping**; *P. ferrophila* valves at the photograph edge or strongly overlapping with other objects were annotated as class 2 (`diatoms_other`). The detector therefore learnt to find usable valves, not all *P. ferrophila* valves. The 80 images of the first round were annotated manually from scratch by the author. For the detector the images are converted to grey and contrast-enhanced with CLAHE (clip limit 2.0, 8 × 8 tiles); the same function is used in training and inference. CLAHE images are used **only by the detector**.
 
-The train/val split is permanent (`logs/split_assignment.csv`): an image keeps its side in all later rounds, the split is stratified by locality (`VAL_RATIO = 0.2`, seed 42) and groups of near-duplicates stay together.
+The train/val split is permanent (`logs/dataset/split_assignment.csv`): an image keeps its side in all later rounds, the split is stratified by locality (`VAL_RATIO = 0.2`, seed 42) and groups of near-duplicates stay together.
 
 ## 4. Training (`DET_02`)
 
