@@ -14,7 +14,7 @@
 | Scale | 0.0642 µm/px (stage micrometer, Olympus BX51, 100×, 155.7 px per 10 µm) |
 | Frozen | verification table from 10 Nov 2026 |
 
-Training logs (`args.yaml`, `environment.json`, `results.csv`), `metrics_log.csv`, `split_assignment.csv`, `verification.csv`, `selection.csv` and the weights of `r5_v3` are in the Zenodo data.
+Training logs (`args.yaml`, `environment.json`, `results.csv`), `metrics_log.csv`, `split_assignment.csv`, `verification.csv` and `selection.csv` are in `logs/` of this repository; the weights of `r5_v3`, the photographs and the crops are in the Zenodo data.
 
 ## Known gaps
 
