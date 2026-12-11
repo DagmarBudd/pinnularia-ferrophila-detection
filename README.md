@@ -7,7 +7,7 @@ Part 1 of the workflow of the Master's thesis **Phenotypic Plasticity of the Dia
 | 1. Detection and crops | **this repository** |
 | 2. Outlines and landmarks | [thelandmarkmaker](https://github.com/DagmarBudd/thelandmarkmaker) |
 | 3. Shape analyses and statistics | [pinnularia-ferrophila-analyses](https://github.com/DagmarBudd/pinnularia-ferrophila-analyses) |
-| Data (photographs, labels, model weights, crops) | Zenodo: **[ZENODO DOI]** |
+| Data (photographs, labels, model weights, crops) | Zenodo: [10.5281/zenodo.25075548](https://doi.org/10.5281/zenodo.25075548) |
 
 ## What it does
 

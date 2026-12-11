@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Detection, cropping and verification of Pinnularia ferrophila valves"
+abstract: "Part 1 of the workflow of the Master's thesis Phenotypic Plasticity of the Diatom Pinnularia ferrophila in Iron-Rich Mineral Springs (Charles University, 2026): detection of valves with YOLOv8 and active learning, cropping and verification."
+authors:
+  - family-names: Budd
+    given-names: Dagmar Marguerite
+    orcid: "https://orcid.org/0009-0000-9775-3583"
+    affiliation: "Charles University, Faculty of Science"
+license: MIT
+repository-code: "https://github.com/DagmarBudd/pinnularia-ferrophila-detection"
+keywords:
+  - Pinnularia ferrophila
+  - diatoms
+  - geometric morphometrics
+  - YOLOv8
+  - active learning
+  - object detection
+references:
+  - type: data
+    title: "Data for: Phenotypic Plasticity of the Diatom Pinnularia ferrophila in Iron-Rich Mineral Springs"
+    authors:
+      - family-names: Budd
+        given-names: Dagmar Marguerite
+        orcid: "https://orcid.org/0009-0000-9775-3583"
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.25075548
+    license: CC-BY-4.0
